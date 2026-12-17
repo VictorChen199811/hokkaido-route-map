@@ -1,0 +1,9 @@
+{
+  "name": "上班愛遲到 下班北海道",
+  "short_name": "北海道路線",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fa",
+  "theme_color": "#1f3a5f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

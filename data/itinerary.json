@@ -1,0 +1,356 @@
+{
+  "days": [
+    {
+      "label": "01/24(日) 台北-羽田",
+      "items": [
+        {
+          "name": "NH854 松山→羽田",
+          "category": "🚗 移動",
+          "start": "2027-01-24T17:50:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "泉天空之湯 羽田空港",
+          "category": "🏡 住宿",
+          "start": "2027-01-24T22:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "01/25(一) 抵達札幌 市區漫步",
+      "items": [
+        {
+          "name": "羽田 T3→T2 免費接駁巴士",
+          "category": "🚗 移動",
+          "start": "2027-01-25T06:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "NH987 羽田→新千歲",
+          "category": "🚗 移動",
+          "start": "2027-01-25T07:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "JR 快速 Airport 新千歲→札幌",
+          "category": "🚗 移動",
+          "start": "2027-01-25T09:40:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "二條市場",
+          "category": "🧁 美食",
+          "start": "2027-01-25T12:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "大通公園・札幌時計台・札幌電視塔",
+          "category": "⛱ 景點",
+          "start": "2027-01-25T14:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "藻岩山纜車 夜景",
+          "category": "⛱ 景點",
+          "start": "2027-01-25T18:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "成吉思汗烤肉",
+          "category": "🧁 美食",
+          "start": "2027-01-25T20:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "住宿(KOKO飯店 札幌大通)",
+          "category": "🏡 住宿",
+          "start": "2027-01-25",
+          "allDay": true,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "01/26(二) 小樽",
+      "items": [
+        {
+          "name": "JR 札幌→小樽",
+          "category": "🚗 移動",
+          "start": "2027-01-26T10:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "三角市場",
+          "category": "🧁 美食",
+          "start": "2027-01-26T11:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "小樽運河",
+          "category": "⛱ 景點",
+          "start": "2027-01-26T12:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "堺町通・北一硝子・音樂盒堂・LeTAO",
+          "category": "⛱ 景點",
+          "start": "2027-01-26T14:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "小樽運河 黃昏點燈",
+          "category": "⛱ 景點",
+          "start": "2027-01-26T18:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "01/27(三) 旭山動物園&美瑛",
+      "items": [
+        {
+          "name": "旭山動物園＋美瑛一日遊",
+          "category": "⛱ 景點",
+          "start": "2027-01-27T08:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "01/28(四) 手稻滑雪",
+      "items": [
+        {
+          "name": "手稻滑雪場 Sapporo Teine",
+          "category": "⛱ 景點",
+          "start": "2027-01-28T10:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "01/29(五) 手稻滑雪 & 備案",
+      "items": [
+        {
+          "name": "手稻滑雪場 Sapporo Teine（Day 2）",
+          "category": "⛱ 景點",
+          "start": "2027-01-29T09:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "備案 1｜定山溪溫泉・豐平峡溫泉",
+          "category": "⛱ 景點",
+          "start": "2027-01-29T18:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "備案 2｜支笏湖冰濤祭",
+          "category": "⛱ 景點",
+          "start": "2027-01-29T18:01:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "備案 3｜札幌市區慢遊",
+          "category": "⛱ 景點",
+          "start": "2027-01-29T18:02:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "01/30(六) 札幌採買",
+      "items": [
+        {
+          "name": "北海道神宮・圓山公園",
+          "category": "⛱ 景點",
+          "start": "2027-01-30T10:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "白色戀人公園",
+          "category": "⛱ 景點",
+          "start": "2027-01-30T12:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "北海道大學・札幌站周邊採買",
+          "category": "⛱ 景點",
+          "start": "2027-01-30T15:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "薄野",
+          "category": "🧁 美食",
+          "start": "2027-01-30T19:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "01/31(日) 札幌-羽田-澀谷",
+      "items": [
+        {
+          "name": "JR 快速 Airport 札幌→新千歲",
+          "category": "🚗 移動",
+          "start": "2027-01-31T10:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "新千歲機場 拉麵道場・ROYCE",
+          "category": "🧁 美食",
+          "start": "2027-01-31T11:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "NH060 新千歲→羽田",
+          "category": "🚗 移動",
+          "start": "2027-01-31T13:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "京急 羽田→青物橫丁",
+          "category": "🚗 移動",
+          "start": "2027-01-31T15:15:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "住宿(東橫INN 品川青物橫丁站)",
+          "category": "🏡 住宿",
+          "start": "2027-01-31T16:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "澀谷十字路口・忠犬八公・MIYASHITA PARK",
+          "category": "⛱ 景點",
+          "start": "2027-01-31T17:00:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "澀谷晚餐・逛街",
+          "category": "🧁 美食",
+          "start": "2027-01-31T19:30:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    },
+    {
+      "label": "02/01(一) 羽田-台北",
+      "items": [
+        {
+          "name": "京急 青物橫丁→羽田 T3",
+          "category": "🚗 移動",
+          "start": "2027-02-01T07:45:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        },
+        {
+          "name": "NH851 羽田→松山",
+          "category": "🚗 移動",
+          "start": "2027-02-01T10:20:00.000+09:00",
+          "allDay": false,
+          "description": null,
+          "jpy": null,
+          "twd": null
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-17T00:00:00.000Z"
+}

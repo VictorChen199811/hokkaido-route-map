@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f3a5f" />
+  <title>上班愛遲到 下班北海道｜每日路線</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>上班愛遲到 下班北海道</h1>
+    <nav id="day-tabs" class="tabs" role="tablist" aria-label="選擇日期"></nav>
+  </header>
+
+  <main>
+    <div id="map" aria-label="當日路線地圖"></div>
+    <section class="panel">
+      <div class="panel-head">
+        <h2 id="day-title"></h2>
+        <a id="day-gmaps" class="btn" target="_blank" rel="noopener">整天在 Google 地圖開啟</a>
+      </div>
+      <ol id="stops" class="stops"></ol>
+      <div id="alts" class="alts" hidden>
+        <h3>備案</h3>
+        <ul id="alt-list" class="stops alt"></ul>
+      </div>
+      <p class="meta"><span id="updated"></span><span id="offline" hidden> · 離線模式</span></p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
