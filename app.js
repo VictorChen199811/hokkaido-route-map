@@ -3,8 +3,6 @@
 
 const DAY_COLORS = ['#2f6fb5', '#c0504d', '#3f8f5a', '#8e5cb5', '#d9822b', '#1f8a8a', '#b5476f', '#5b6b2f', '#4a5a7a'];
 const TZ = 'Asia/Tokyo'; // 判斷「今天」用
-// Notion 裡的時間是以台灣時區存的當地時刻（例如 11:30 午餐存成 11:30 +08:00），照 Notion 的樣子顯示
-const DISPLAY_TZ = 'Asia/Taipei';
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -16,9 +14,12 @@ const gmapsMulti = (pts) => `https://www.google.com/maps/dir/${pts.map((p) => `$
 
 const sameSpot = (a, b) => a && b && Math.abs(a[0] - b[0]) < 1e-4 && Math.abs(a[1] - b[1]) < 1e-4;
 
+// 照 Notion 填的時刻顯示：直接取時間字串裡的「時:分」，不換算時區。
+// Notion 存的時區會跟著填寫時的設定（目前是 +09:00 日本時間），換算反而會差一小時。
 function fmtTime(item) {
   if (!item.start || item.allDay) return '';
-  return new Intl.DateTimeFormat('zh-TW', { timeZone: DISPLAY_TZ, hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(item.start));
+  const m = /T(\d{2}):(\d{2})/.exec(item.start);
+  return m ? `${m[1]}:${m[2]}` : '';
 }
 
 function fmtPrice(item) {
@@ -304,5 +305,5 @@ updateOnline();
 main();
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch((err) => console.warn('SW 註冊失敗', err));
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch((err) => console.warn('SW 註冊失敗', err));
 }

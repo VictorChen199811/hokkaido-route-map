@@ -61,10 +61,11 @@ function toItem(page) {
 }
 
 // 沒有時間的項目（例如整天的住宿）排在當天最後
+// 有時間的照 Notion 填的時刻排（不換算時區，和網頁顯示一致）
 function sortKey(item) {
   if (!item.start) return '9';
   if (item.allDay) return `${item.start}T99`;
-  return new Date(item.start).toISOString();
+  return item.start.slice(0, 16);
 }
 
 const pages = await queryAll();
